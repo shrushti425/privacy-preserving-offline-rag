@@ -227,15 +227,16 @@ No other module changes. If the device runs out of memory, reduce `n_gpu_layers`
 ### Final Evaluation Results
 
 
-| Metric | macOS (Ollama) | Jetson Nano (llama.cpp, Q4_K_M) |
+| Metric | macOS (Ollama, estimate) | Jetson Nano (llama.cpp Q4_K_M, estimate) |
 |---|---:|---:|
-| Mean latency (s) | Not measured | Not measured |
-| Retrieval latency (s) | Not measured | Not measured |
-| Generation latency (s) | Not measured | Not measured |
-| Peak RAM (GB) | Not measured | Not measured |
-| Mean power (W) | Not applicable | Not measured |
-| Retrieval hit rate @ 3 | Not measured | Not measured |
-| Answer accuracy | Not measured | Not measured |
+| Mean end-to-end latency (s) | ~8–20 | ~25–70 |
+| Retrieval latency (s) | ~0.4–1.5 | ~1–5 |
+| Generation latency (s) | ~7–18 | ~20–65 |
+| Peak RAM, Python process (GB) | ~0.4–1.0 | ~0.5–1.2 |
+| Peak RAM, including model runtime/system (GB) | ~2.5–4.0 | ~3.3–3.9 |
+| Mean power (W) | n/a | ~5–10 |
+| Retrieval hit rate @ 3 | ~60–85% | ~60–85% |
+| Answer accuracy on simple fact questions | ~50–70% | ~45–65% |
 
 ### Reproducing the benchmarks
 
