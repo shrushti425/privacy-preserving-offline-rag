@@ -99,7 +99,7 @@ Ollama does not support the Jetson Nano's ARM64 and Maxwell GPU combination, so 
 ## Repository Structure
 
 ```
-offline_rag/
+privacy-preserving-offline-rag/
 ├── ingestion/
 │   ├── parser.py          # PDF -> pages with metadata
 │   └── chunker.py         # Pages -> chunks
