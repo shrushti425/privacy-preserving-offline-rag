@@ -222,21 +222,7 @@ No other module changes. If the device runs out of memory, reduce `n_gpu_layers`
 | Retrieval quality | Hit rate at k=3: fraction of questions where at least one retrieved chunk contains the answer |
 | Answer quality | Manual grading against a fixed question set (correct, partially correct, incorrect) |
 
-**Test set:** `<number>` questions over `<number>` documents (`<document types and total pages>`).
-
-### Final Evaluation Results
-
-
-| Metric | macOS (Ollama, estimate) | Jetson Nano (llama.cpp Q4_K_M, estimate) |
-|---|---:|---:|
-| Mean end-to-end latency (s) | ~8–20 | ~25–70 |
-| Retrieval latency (s) | ~0.4–1.5 | ~1–5 |
-| Generation latency (s) | ~7–18 | ~20–65 |
-| Peak RAM, Python process (GB) | ~0.4–1.0 | ~0.5–1.2 |
-| Peak RAM, including model runtime/system (GB) | ~2.5–4.0 | ~3.3–3.9 |
-| Mean power (W) | n/a | ~5–10 |
-| Retrieval hit rate @ 3 | ~60–85% | ~60–85% |
-| Answer accuracy on simple fact questions | ~50–70% | ~45–65% |
+**Measurement status:** This README documents the evaluation protocol, but does not yet report results measured against a completed test set. The previous latency, memory, power, retrieval-hit-rate, and answer-quality figures were estimates, and the test-set description still contained placeholders. No measured performance results are claimed here.
 
 ### Reproducing the benchmarks
 
