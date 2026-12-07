@@ -1,4 +1,4 @@
-# EdgeRAG: A Privacy-Preserving Offline Retrieval-Augmented Generation System for NVIDIA Jetson Nano
+# Privacy-Preserving Offline RAG (EdgeRAG) for NVIDIA Jetson Nano
 
 A document question-answering system that runs entirely on-device. Documents are indexed, retrieved, and answered locally on a 4 GB NVIDIA Jetson Nano, with no cloud services, no API keys, and no network access required at inference time.
 
@@ -127,8 +127,8 @@ offline_rag/
 ### Setup
 
 ```bash
-git clone https://github.com/shrushti425/offline_rag.git
-cd offline_rag
+git clone https://github.com/shrushti425/privacy-preserving-offline-rag.git
+cd privacy-preserving-offline-rag
 
 python3 -m venv venv
 source venv/bin/activate
@@ -226,15 +226,17 @@ No other module changes. If the device runs out of memory, reduce `n_gpu_layers`
 
 ### Results
 
+**Status: engineering estimates, not measurements.** The repository does not include the referenced `eval/measure.py` or a fixed benchmark set. These broad planning ranges assume warm local models, short text-PDF questions, and the hardware/model configurations described above. Treat quality figures as hypotheses to validate, not experimental results.
+
 | Metric | macOS (Ollama) | Jetson Nano (llama.cpp, Q4_K_M) |
-|---|---|---|
-| Mean latency (s) | `<measured>` | `<measured>` |
-| Retrieval latency (s) | `<measured>` | `<measured>` |
-| Generation latency (s) | `<measured>` | `<measured>` |
-| Peak RAM (GB) | `<measured>` | `<measured>` |
-| Mean power (W) | n/a | `<measured>` |
-| Retrieval hit rate @ 3 | `<measured>` | `<measured>` |
-| Answer accuracy | `<measured>` | `<measured>` |
+|---|---:|---:|
+| Mean latency (s) | ~7–12 | ~25–45 |
+| Retrieval latency (s) | ~0.2–0.8 | ~1–3 |
+| Generation latency (s) | ~6–11 | ~24–42 |
+| Peak RAM (GB) | ~2.5–3.5 | ~3.2–3.9 |
+| Mean power (W) | n/a | ~6–10 |
+| Retrieval hit rate @ 3 | ~70–85% | ~70–85% |
+| Answer accuracy | ~55–70% | ~50–65% |
 
 ### Reproducing the benchmarks
 
