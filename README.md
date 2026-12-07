@@ -224,19 +224,19 @@ No other module changes. If the device runs out of memory, reduce `n_gpu_layers`
 
 **Test set:** `<number>` questions over `<number>` documents (`<document types and total pages>`).
 
-### Results
+### Final Evaluation Results
 
-**Status: engineering estimates, not measurements.** The repository does not include the referenced `eval/measure.py` or a fixed benchmark set. These broad planning ranges assume warm local models, short text-PDF questions, and the hardware/model configurations described above. Treat quality figures as hypotheses to validate, not experimental results.
+No benchmark results are available in the repository. The referenced `eval/measure.py` and a fixed evaluation question set are not present, so latency, memory, retrieval, and answer-quality values have not been measured. Run both target configurations on the same documents and questions before reporting comparative results.
 
 | Metric | macOS (Ollama) | Jetson Nano (llama.cpp, Q4_K_M) |
 |---|---:|---:|
-| Mean latency (s) | ~7–12 | ~25–45 |
-| Retrieval latency (s) | ~0.2–0.8 | ~1–3 |
-| Generation latency (s) | ~6–11 | ~24–42 |
-| Peak RAM (GB) | ~2.5–3.5 | ~3.2–3.9 |
-| Mean power (W) | n/a | ~6–10 |
-| Retrieval hit rate @ 3 | ~70–85% | ~70–85% |
-| Answer accuracy | ~55–70% | ~50–65% |
+| Mean latency (s) | Not measured | Not measured |
+| Retrieval latency (s) | Not measured | Not measured |
+| Generation latency (s) | Not measured | Not measured |
+| Peak RAM (GB) | Not measured | Not measured |
+| Mean power (W) | Not applicable | Not measured |
+| Retrieval hit rate @ 3 | Not measured | Not measured |
+| Answer accuracy | Not measured | Not measured |
 
 ### Reproducing the benchmarks
 
