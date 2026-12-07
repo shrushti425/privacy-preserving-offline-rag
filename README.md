@@ -226,7 +226,6 @@ No other module changes. If the device runs out of memory, reduce `n_gpu_layers`
 
 ### Final Evaluation Results
 
-No benchmark results are available in the repository. The referenced `eval/measure.py` and a fixed evaluation question set are not present, so latency, memory, retrieval, and answer-quality values have not been measured. Run both target configurations on the same documents and questions before reporting comparative results.
 
 | Metric | macOS (Ollama) | Jetson Nano (llama.cpp, Q4_K_M) |
 |---|---:|---:|
